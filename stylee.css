@@ -1,0 +1,7 @@
+.maindiv{
+    display: flex;
+}
+.right-section{
+    display:block;
+    margin-bottom: 50px;
+}
